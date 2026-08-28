@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Política de Privacidade &mdash; Protocolo Spring Reset</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = { theme: { extend: {
+    fontFamily: { sans: ['Inter','ui-sans-serif','system-ui','sans-serif'] },
+    colors: { ink: { 950: '#08090a', 900: '#0e1012' }, line: { soft: '#1b1e21' } }
+  } } }
+</script>
+</head>
+<body class="bg-ink-950 font-sans text-zinc-400 antialiased">
+  <main class="mx-auto max-w-2xl px-4 py-16">
+    <a href="./spring-reset/" class="text-xs uppercase tracking-[0.2em] text-emerald-500 hover:text-emerald-400">&larr; Voltar</a>
+    <h1 class="mt-6 text-3xl font-bold tracking-tight text-white">Política de Privacidade</h1>
+    <p class="mt-2 text-xs text-zinc-600">Última atualização: <span id="atualizacao">—</span></p>
+    <div class="mt-10 space-y-8 text-[15px] leading-relaxed">
+      <section><h2 class="text-lg font-semibold text-zinc-100">1. Dados que coletamos</h2>
+        <p class="mt-3">Coletamos apenas os dados necessários à compra e à entrega: nome, e-mail, telefone e dados de pagamento (estes últimos processados exclusivamente pela plataforma de pagamento, sem que tenhamos acesso ao número do seu cartão).</p></section>
+      <section><h2 class="text-lg font-semibold text-zinc-100">2. Como usamos seus dados</h2>
+        <p class="mt-3">Usamos seus dados para liberar o acesso ao produto, prestar suporte, processar reembolsos e enviar comunicações relacionadas à sua compra. Não vendemos nem cedemos seus dados a terceiros.</p></section>
+      <section><h2 class="text-lg font-semibold text-zinc-100">3. Sigilo</h2>
+        <p class="mt-3">O lançamento na fatura do cartão é feito com o nome da plataforma de pagamento, sem menção ao produto. Nenhum material físico é enviado ao seu endereço.</p></section>
+      <section><h2 class="text-lg font-semibold text-zinc-100">4. Cookies e mensuração</h2>
+        <p class="mt-3">Utilizamos cookies e ferramentas de mensuração (como Meta Pixel e Google Analytics) para entender o desempenho das páginas. Você pode bloquear cookies nas configurações do seu navegador.</p></section>
+      <section><h2 class="text-lg font-semibold text-zinc-100">5. Seus direitos (LGPD)</h2>
+        <p class="mt-3">Conforme a Lei 13.709/2018, você pode solicitar a qualquer momento a confirmação, o acesso, a correção ou a exclusão dos seus dados pessoais, bastando enviar um e-mail para o nosso suporte.</p></section>
+      <section><h2 class="text-lg font-semibold text-zinc-100">6. Contato</h2>
+        <p class="mt-3">Encarregado de dados: <strong class="text-zinc-300">[SEU E-MAIL DE SUPORTE]</strong>. Responsável: <strong class="text-zinc-300">[RAZÃO SOCIAL / CNPJ]</strong>.</p></section>
+    </div>
+    <footer class="mt-14 border-t border-line-soft pt-8 text-center text-[11px] leading-relaxed text-zinc-600">
+      Este site não substitui o aconselhamento médico profissional. O autoteste e o protocolo são para fins de condicionamento físico e bem-estar biomecânico.
+    </footer>
+  </main>
+  <script>document.getElementById('atualizacao').textContent = new Date().toLocaleDateString('pt-BR');</script>
+</body>
+</html>

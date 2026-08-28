@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Protocolo Spring Reset</title>
+<meta name="description" content="Apresentação sigilosa: a manobra física de 2 minutos que reeduca o reflexo involuntário do controle masculino.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  if (window.tailwind) tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
+        colors: {
+          ink:  { 950: '#08090a', 900: '#0e1012', 850: '#141618', 800: '#1c1f22' },
+          line: { DEFAULT: '#26292d', soft: '#1b1e21' }
+        },
+        keyframes: {
+          rise: { '0%': { opacity: '0', transform: 'translateY(16px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } },
+          glow: { '0%,100%': { opacity: '.55' }, '50%': { opacity: '1' } }
+        },
+        animation: {
+          rise: 'rise .7s cubic-bezier(.16,1,.3,1) both',
+          glow: 'glow 2.6s ease-in-out infinite'
+        }
+      }
+    }
+  }
+</script>
+<style>
+  /* Fallback caso o CDN do Tailwind demore ou falhe */
+  html, body { background: #08090a; color: #d4d4d8; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+  [hidden] { display: none !important; }
+  html { scroll-behavior: smooth; }
+  body { -webkit-font-smoothing: antialiased; }
+  /* Acordeão: transição de altura sem JS de medição */
+  .faq-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s cubic-bezier(.16,1,.3,1); }
+  .faq-item[data-open="true"] .faq-panel { grid-template-rows: 1fr; }
+  .faq-panel > div { overflow: hidden; }
+  .faq-item[data-open="true"] .faq-icon { transform: rotate(45deg); }
+  .faq-icon { transition: transform .3s cubic-bezier(.16,1,.3,1); }
+  [data-reveal] > * { animation: none; }
+</style>
+</head>
+<body class="bg-ink-950 text-zinc-300 font-sans antialiased selection:bg-emerald-500/30">
+
+  <!-- ============ TOPO / SIGILO ============ -->
+  <div class="border-b border-line-soft bg-ink-900/80 backdrop-blur">
+    <div class="mx-auto flex max-w-3xl items-center justify-center gap-2 px-4 py-2.5 text-[11px] uppercase tracking-[0.18em] text-zinc-500">
+      <span class="inline-block h-1.5 w-1.5 rounded-full bg-emerald-500 animate-glow"></span>
+      Apresentação privada &middot; conteúdo sigiloso
+    </div>
+  </div>
+
+  <main class="mx-auto max-w-3xl px-4 pb-20 pt-10 sm:pt-14">
+
+    <!-- ============ CABEÇALHO / HEADLINE ============ -->
+    <header class="text-center">
+      <p class="text-[11px] font-semibold uppercase tracking-[0.3em] text-emerald-500">Protocolo Spring Reset</p>
+      <h1 class="mt-5 text-balance text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-[2.6rem] sm:leading-[1.1]">
+        A manobra física de <span class="text-emerald-400">2 minutos</span> que reativa a sua trava muscular pélvica
+      </h1>
+      <p class="mx-auto mt-5 max-w-xl text-pretty text-base leading-relaxed text-zinc-400 sm:text-lg">
+        Sem pílulas, sem sprays e sem técnicas mentais no meio da relação. Assista à apresentação completa abaixo &mdash; o acesso ao protocolo é liberado ao final do vídeo.
+      </p>
+    </header>
+
+    <!-- ============ PLAYER DE VÍDEO ============ -->
+    <section class="mt-9">
+      <div class="rounded-2xl border border-line bg-ink-900 p-2 shadow-2xl shadow-black/60">
+        <div id="player" class="relative aspect-video w-full overflow-hidden rounded-xl bg-black">
+          <!-- COLE AQUI O EMBED DA SUA VSL (iframe do VTurb / Panda / YouTube).
+               Enquanto não houver embed, o placeholder abaixo é exibido. -->
+          <div id="player-placeholder" class="absolute inset-0 grid place-content-center gap-3 text-center">
+            <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full border border-line bg-ink-850">
+              <svg class="h-6 w-6 translate-x-0.5 text-emerald-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.54.84l10.79-6.86a1 1 0 0 0 0-1.68L9.54 4.3A1 1 0 0 0 8 5.14Z"/></svg>
+            </div>
+            <p class="px-6 text-sm text-zinc-500">Área do player &mdash; insira o embed da VSL em <code class="text-zinc-400">#player</code></p>
+          </div>
+        </div>
+      </div>
+      <p class="mt-3 flex items-center justify-center gap-2 text-center text-xs text-zinc-500">
+        <svg class="h-4 w-4 shrink-0 text-zinc-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>
+        Aumente o volume do seu aparelho. Recomendamos assistir em local reservado.
+      </p>
+    </section>
+
+    <!-- ============ AVISO DE CARREGAMENTO (antes da liberação) ============ -->
+    <div id="lock" class="mt-10 rounded-2xl border border-dashed border-line bg-ink-900/50 px-6 py-7 text-center">
+      <div class="mx-auto mb-3 h-1 w-full max-w-xs overflow-hidden rounded-full bg-ink-800">
+        <div id="lock-bar" class="h-full w-0 rounded-full bg-emerald-500/70 transition-[width] duration-1000 ease-linear"></div>
+      </div>
+      <p class="text-sm text-zinc-400">
+        O botão de acesso e as condições completas são liberados durante a apresentação.
+      </p>
+      <p class="mt-1 text-xs text-zinc-600">Continue assistindo &mdash; falta <span id="lock-time" class="font-semibold text-zinc-400">09:00</span></p>
+    </div>
+
+    <!-- ============ BLOCO LIBERADO APÓS 9 MINUTOS ============ -->
+    <div id="reveal" data-reveal hidden>
+
+      <!-- CTA PRINCIPAL -->
+      <section class="mt-10 animate-rise rounded-2xl border border-emerald-500/30 bg-gradient-to-b from-emerald-500/[0.07] to-transparent p-6 text-center sm:p-8">
+        <p class="text-[11px] font-semibold uppercase tracking-[0.25em] text-emerald-500">Acesso liberado</p>
+        <h2 class="mt-3 text-2xl font-bold tracking-tight text-white sm:text-3xl">Quero destravar o Protocolo Spring Reset</h2>
+        <p class="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-zinc-400">
+          Acesso digital imediato, pagamento sigiloso e garantia incondicional de 7 dias.
+        </p>
+        <a id="cta-top" href="#" data-checkout
+           class="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-500 px-6 py-4 text-base font-bold text-ink-950 shadow-lg shadow-emerald-500/20 transition hover:bg-emerald-400 hover:shadow-emerald-400/30 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300 focus-visible:ring-offset-2 focus-visible:ring-offset-ink-950 active:scale-[.99] sm:w-auto sm:px-10">
+          QUERO ACESSO IMEDIATO
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <div class="mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[11px] uppercase tracking-wider text-zinc-500">
+          <span>Compra 100% sigilosa</span><span class="text-zinc-700">&bull;</span>
+          <span>Acesso digital imediato</span><span class="text-zinc-700">&bull;</span>
+          <span>Garantia de 7 dias</span>
+        </div>
+      </section>
+
+      <!-- ============ 1. BÔNUS: POTÊNCIA VASCULAR TOTAL ============ -->
+      <section class="mt-8 animate-rise [animation-delay:.08s]">
+        <div class="relative overflow-hidden rounded-2xl border border-amber-400/25 bg-ink-900 p-6 sm:p-8">
+          <div class="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-amber-400/10 blur-3xl"></div>
+
+          <div class="relative flex items-start gap-4">
+            <div class="relative shrink-0">
+              <div class="absolute inset-0 rounded-xl bg-amber-400/25 blur-md animate-glow" aria-hidden="true"></div>
+              <div class="relative flex h-12 w-12 items-center justify-center rounded-xl border border-amber-400/40 bg-amber-400/10">
+                <svg class="h-6 w-6 text-amber-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/>
+                  <path d="M12 8S10.5 3.5 8 3.5a2.25 2.25 0 0 0 0 4.5h4Zm0 0s1.5-4.5 4-4.5a2.25 2.25 0 0 1 0 4.5h-4Z"/>
+                </svg>
+              </div>
+            </div>
+            <div>
+              <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-amber-400">Incluso hoje, sem custo adicional</p>
+              <h2 class="mt-2 text-pretty text-xl font-bold leading-snug text-white sm:text-2xl">
+                🎁 BÔNUS EXCLUSIVO GRÁTIS: Protocolo Potência Vascular Total
+              </h2>
+              <p class="mt-2 text-sm font-medium text-zinc-400">
+                <span class="text-zinc-500 line-through">De R$ 97</span>
+                <span class="mx-1.5 text-zinc-700">&rarr;</span>
+                <span class="rounded-md bg-amber-400/10 px-2 py-0.5 font-bold text-amber-300">por R$ 0</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="relative mt-6 space-y-4 border-t border-line-soft pt-6 text-[15px] leading-relaxed text-zinc-400">
+            <p>
+              A ciência cardiovascular é clara: a rigidez masculina depende 100% da integridade do seu fluxo sanguíneo arterial. De nada adianta reativar a sua mola de retenção muscular se as artérias pélvicas estiverem congestionadas devido ao sedentarismo e à má circulação diária.
+            </p>
+            <p>
+              Neste guia prático digital, você vai descobrir como desobstruir e blindar o seu sistema vascular de forma natural através de movimentos simples que restabelecem o fluxo sanguíneo pélvico massivo, garantindo máxima rigidez e protegendo a sua saúde.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 2. GARANTIA INCONDICIONAL DE 7 DIAS ============ -->
+      <section class="mt-8 animate-rise [animation-delay:.16s]">
+        <div class="rounded-2xl border border-line bg-ink-900 p-6 sm:p-8">
+          <div class="grid items-center gap-8 sm:grid-cols-[168px,1fr] sm:gap-10">
+
+            <!-- Selo gráfico -->
+            <div class="mx-auto w-full max-w-[168px]">
+              <svg viewBox="0 0 200 200" class="h-auto w-full" role="img" aria-labelledby="selo-titulo">
+                <title id="selo-titulo">Selo de Garantia de 7 Dias</title>
+                <defs>
+                  <path id="arcTop" d="M100 100 m -74 0 a 74 74 0 1 1 148 0" fill="none"/>
+                  <path id="arcBottom" d="M100 100 m 66 0 a 66 66 0 1 1 -132 0" fill="none"/>
+                  <linearGradient id="selo-g" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#34d399"/><stop offset="100%" stop-color="#0f766e"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="100" cy="100" r="92" fill="none" stroke="#26292d" stroke-width="1.5"/>
+                <circle cx="100" cy="100" r="84" fill="none" stroke="url(#selo-g)" stroke-width="2" stroke-dasharray="4 7" stroke-linecap="round" opacity=".8"/>
+                <circle cx="100" cy="100" r="62" fill="#0e1012" stroke="#34d399" stroke-width="1.5" opacity=".9"/>
+                <text fill="#a1a1aa" font-family="Inter,sans-serif" font-size="11.5" font-weight="600" letter-spacing="3.6">
+                  <textPath href="#arcTop" startOffset="50%" text-anchor="middle">GARANTIA INCONDICIONAL</textPath>
+                </text>
+                <text fill="#52525b" font-family="Inter,sans-serif" font-size="9.5" font-weight="600" letter-spacing="3.2">
+                  <textPath href="#arcBottom" startOffset="50%" text-anchor="middle">SEM PERGUNTAS · SEM BUROCRACIA</textPath>
+                </text>
+                <text x="100" y="97" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="46" font-weight="800">7</text>
+                <text x="100" y="119" text-anchor="middle" fill="#e4e4e7" font-family="Inter,sans-serif" font-size="14" font-weight="700" letter-spacing="4">DIAS</text>
+                <path d="M84 133h32" stroke="#34d399" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+              </svg>
+            </div>
+
+            <!-- Texto -->
+            <div>
+              <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-emerald-500">Risco zero para você</p>
+              <h2 class="mt-2 text-xl font-bold tracking-tight text-white sm:text-2xl">Garantia Blindada de Satisfação Total</h2>
+              <p class="mt-4 text-[15px] leading-relaxed text-zinc-400">
+                O risco é todo meu. Teste o Protocolo Spring Reset por 7 dias inteiros. Se você não notar a sua trava muscular pélvica reagindo de forma automática e involuntária na hora H, ou se por qualquer motivo você não achar que este é o método mais simples do mundo para obter controle total... basta me enviar um único e-mail. Eu devolvo 100% do seu dinheiro de forma imediata, sem perguntas, sem burocracia e com o mesmo sigilo de sempre.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 3. FAQ (ACORDEÃO) ============ -->
+      <section class="mt-8 animate-rise [animation-delay:.24s]">
+        <h2 class="text-center text-xl font-bold tracking-tight text-white sm:text-2xl">Perguntas frequentes</h2>
+        <p class="mt-2 text-center text-sm text-zinc-500">Tudo o que os homens costumam perguntar antes de começar.</p>
+
+        <div id="faq" class="mt-6 divide-y divide-line-soft overflow-hidden rounded-2xl border border-line bg-ink-900">
+
+          <div class="faq-item" data-open="false">
+            <h3>
+              <button type="button" class="faq-trigger flex w-full items-center justify-between gap-4 px-5 py-5 text-left transition hover:bg-ink-850 focus:outline-none focus-visible:bg-ink-850" aria-expanded="false" aria-controls="faq-p1">
+                <span class="text-[15px] font-semibold text-zinc-100">Como o produto vai aparecer na fatura do meu cartão de crédito?</span>
+                <svg class="faq-icon h-5 w-5 shrink-0 text-emerald-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-p1" role="region">
+              <div><p class="px-5 pb-6 pr-10 text-[15px] leading-relaxed text-zinc-400">
+                O seu sigilo é a nossa prioridade absoluta. Na fatura do seu cartão de crédito, o lançamento aparecerá de forma extremamente discreta, apenas com o nome da plataforma de pagamento (ex: "PAY-PROT"), sem qualquer menção ao assunto do produto ou ao nome "Spring Reset". Ninguém saberá o que você comprou.
+              </p></div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-open="false">
+            <h3>
+              <button type="button" class="faq-trigger flex w-full items-center justify-between gap-4 px-5 py-5 text-left transition hover:bg-ink-850 focus:outline-none focus-visible:bg-ink-850" aria-expanded="false" aria-controls="faq-p2">
+                <span class="text-[15px] font-semibold text-zinc-100">Vou receber algum livro ou pacote na minha casa?</span>
+                <svg class="faq-icon h-5 w-5 shrink-0 text-emerald-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-p2" role="region">
+              <div><p class="px-5 pb-6 pr-10 text-[15px] leading-relaxed text-zinc-400">
+                Não. O Protocolo Spring Reset é um programa 100% digital. Você receberá o link de acesso exclusivo imediatamente por e-mail e WhatsApp logo após a aprovação do pagamento. Você poderá ler ou assistir do seu celular, tablet ou computador, de forma totalmente privada e segura.
+              </p></div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-open="false">
+            <h3>
+              <button type="button" class="faq-trigger flex w-full items-center justify-between gap-4 px-5 py-5 text-left transition hover:bg-ink-850 focus:outline-none focus-visible:bg-ink-850" aria-expanded="false" aria-controls="faq-p3">
+                <span class="text-[15px] font-semibold text-zinc-100">A Manobra de Reset realmente funciona se eu já tentei de tudo?</span>
+                <svg class="faq-icon h-5 w-5 shrink-0 text-emerald-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-p3" role="region">
+              <div><p class="px-5 pb-6 pr-10 text-[15px] leading-relaxed text-zinc-400">
+                Sim, porque ao contrário de técnicas mentais, sprays ou exercícios de contração consciente (que urologistas provam ser quase impossíveis de se aplicar no meio da relação sem estragar o prazer), a nossa manobra física de 2 minutos reeduca o seu reflexo involuntário. O seu corpo passa a travar o clímax de forma automática, sem que você precise pensar.
+              </p></div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CTA FINAL -->
+      <section class="mt-8 animate-rise [animation-delay:.32s] text-center">
+        <a href="#" data-checkout
+           class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-500 px-6 py-4 text-base font-bold text-ink-950 shadow-lg shadow-emerald-500/20 transition hover:bg-emerald-400 hover:shadow-emerald-400/30 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300 focus-visible:ring-offset-2 focus-visible:ring-offset-ink-950 active:scale-[.99] sm:w-auto sm:px-12">
+          COMEÇAR AGORA COM O BÔNUS GRÁTIS
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <p class="mt-4 text-xs text-zinc-600">Pagamento processado em ambiente criptografado. Lançamento discreto na fatura.</p>
+      </section>
+
+    </div><!-- /#reveal -->
+  </main>
+
+  <!-- ============ 4. RODAPÉ DE COMPLIANCE ============ -->
+  <footer class="border-t border-line-soft">
+    <div class="mx-auto max-w-3xl px-4 py-10 text-center">
+      <nav class="flex items-center justify-center gap-4 text-xs text-zinc-500">
+        <a href="../termos-de-uso.html" class="underline-offset-4 transition hover:text-zinc-300 hover:underline">Termos de Uso</a>
+        <span class="text-zinc-700" aria-hidden="true">&bull;</span>
+        <a href="../politica-de-privacidade.html" class="underline-offset-4 transition hover:text-zinc-300 hover:underline">Políticas de Privacidade</a>
+      </nav>
+      <p class="mx-auto mt-5 max-w-xl text-[11px] leading-relaxed text-zinc-600">
+        Este site não substitui o aconselhamento médico profissional. O autoteste e o protocolo são para fins de condicionamento físico e bem-estar biomecânico.
+      </p>
+      <p class="mt-4 text-[11px] text-zinc-700">&copy; <span id="ano">2026</span> Protocolo Spring Reset. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ===================== CONFIGURAÇÃO ===================== */
+  var CONFIG = {
+    // 1) Cole aqui o seu link de checkout (PerfectPay, Hotmart, Kiwify...)
+    checkoutUrl: 'https://go.perfectpay.com.br/SEU-CODIGO-AQUI',
+    // 2) Tempo de espera até liberar o botão e as seções (9 minutos = 540s)
+    delaySeconds: 540,
+    // 3) Se true, quem já esperou uma vez não espera de novo ao recarregar
+    persist: true,
+    storageKey: 'spring_reset_delay_v1'
+  };
+  /* ======================================================== */
+
+  var reveal  = document.getElementById('reveal');
+  var lock    = document.getElementById('lock');
+  var bar     = document.getElementById('lock-bar');
+  var timeEl  = document.getElementById('lock-time');
+  var anoEl   = document.getElementById('ano');
+  if (anoEl) anoEl.textContent = new Date().getFullYear();
+
+  // Aplica o link de checkout em todos os botões
+  Array.prototype.forEach.call(document.querySelectorAll('[data-checkout]'), function (a) {
+    a.setAttribute('href', CONFIG.checkoutUrl);
+    a.setAttribute('rel', 'noopener');
+  });
+
+  function store(key, value) { try { localStorage.setItem(key, value); } catch (e) {} }
+  function load(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
+
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+
+  function showReveal() {
+    if (!reveal || !reveal.hasAttribute('hidden')) return;
+    if (lock) lock.remove();
+    reveal.removeAttribute('hidden');
+  }
+
+  // Bypass para testes: adicione ?liberar=1 na URL
+  var bypass = /(?:\?|&)liberar=1(?:&|$)/.test(location.search);
+
+  // Recupera o instante em que o visitante começou a assistir
+  var startedAt = CONFIG.persist ? parseInt(load(CONFIG.storageKey), 10) : NaN;
+  if (!startedAt || isNaN(startedAt) || startedAt > Date.now()) {
+    startedAt = Date.now();
+    if (CONFIG.persist) store(CONFIG.storageKey, String(startedAt));
+  }
+
+  function tick() {
+    var elapsed   = Math.floor((Date.now() - startedAt) / 1000);
+    var remaining = Math.max(0, CONFIG.delaySeconds - elapsed);
+
+    if (timeEl) timeEl.textContent = pad(Math.floor(remaining / 60)) + ':' + pad(remaining % 60);
+    if (bar) bar.style.width = Math.min(100, (elapsed / CONFIG.delaySeconds) * 100) + '%';
+
+    if (remaining <= 0) { showReveal(); return; }
+    setTimeout(tick, 1000);
+  }
+
+  if (bypass) { showReveal(); } else { tick(); }
+
+  /* ===================== ACORDEÃO DO FAQ ===================== */
+  var items = document.querySelectorAll('#faq .faq-item');
+  Array.prototype.forEach.call(items, function (item) {
+    var trigger = item.querySelector('.faq-trigger');
+    trigger.addEventListener('click', function () {
+      var willOpen = item.getAttribute('data-open') !== 'true';
+      // Fecha os demais (comportamento de acordeão)
+      Array.prototype.forEach.call(items, function (other) {
+        other.setAttribute('data-open', 'false');
+        other.querySelector('.faq-trigger').setAttribute('aria-expanded', 'false');
+      });
+      if (willOpen) {
+        item.setAttribute('data-open', 'true');
+        trigger.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
