@@ -1,0 +1,10 @@
+{
+  "name": "caderneta-do-mes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Controle de gastos por foto do cupom fiscal.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.72.0"
+  }
+}
